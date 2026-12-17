@@ -240,7 +240,7 @@ p{margin:0 0 1.1em}
 
 /* ---------- Responsive ---------- */
 @media(max-width:860px){
-  .nav-toggle{display:block}
+  .nav-toggle{display:block;min-width:44px;min-height:44px}
   .nav-links{
     position:absolute;top:100%;left:0;right:0;
     flex-direction:column;align-items:stretch;gap:0;
